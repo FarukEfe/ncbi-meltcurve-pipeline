@@ -14,7 +14,7 @@ from urllib.request import Request, urlopen
 # Run definitions
 MAX_MISSES = 4
 BLAST_URL = "https://blast.ncbi.nlm.nih.gov/Blast.cgi"
-EMAIL = "farukefeyencilek@gmail.com"
+EMAIL = "youremail@gmail.com"
 TOOL = "ncbi-meltcurve-pipeline"
 POLL_SECONDS = 60  
 
