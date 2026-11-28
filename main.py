@@ -1,5 +1,5 @@
 import argparse, csv, os
-from run import blast_run
+from melt.run import blast_run
 
 
 # MARK: Parser

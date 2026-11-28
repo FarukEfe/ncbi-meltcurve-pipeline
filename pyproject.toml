@@ -7,4 +7,6 @@ requires-python = ">=3.13"
 dependencies = [
     "argparse>=1.4.0",
     "biopython>=1.88",
+    "pandas>=3.1.1",
+    "scipy>=1.18.1",
 ]
