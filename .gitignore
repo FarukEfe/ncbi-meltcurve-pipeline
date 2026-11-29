@@ -1,7 +1,9 @@
+# Folders
 data/
-.python-version
-*.pdf
 results/
+backup/
+
+# Python
+.python-version
 __pycache__
 .venv
-*.zip
